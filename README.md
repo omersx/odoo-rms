@@ -8,6 +8,13 @@ launcher, server-side guards for refunds and stock moves, and POS screens that s
 Not a fork of Odoo. Not a new POS, stock or accounting engine. One small add-on
 (`custom_addons/retail_management`, 34 files, 22 automated tests) and **no changes to Odoo core**.
 
+## UI Preview
+
+<img width="1914" height="834" alt="IMG_20261202_161107" src="https://github.com/user-attachments/assets/794ad8e6-9f02-47ac-a44a-a671f080ca13" />
+<img width="4800" height="2142" alt="home-page" src="https://github.com/user-attachments/assets/2c69dc4d-cc2a-4a83-8781-453d41902b19" />
+
+
+
 ## What it adds over stock Odoo
 
 | # | Feature | Where it lives |
